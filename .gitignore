@@ -1,0 +1,14 @@
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Variables secrètes
+.env
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
